@@ -1,0 +1,35 @@
+# Fourier proof and normalization
+
+Write `C=2πd`, `a=n/2`, and `N=2^n−1`. On a balanced dual pair with common squared minimum d, write `u=|x|²/d` and `t=Cu`. Average the two lattice sums with weights 1 and 1/V, normalized to sum to one, where V is the covolume of the first lattice. Denote this mean by E. Every count below counts antipodal pairs. An odd Fourier eigenfunction has mean lattice sum zero. Proposition 8.7 reduces a strict upper bound to a strict negative upper bound for this sum. The output margin in results.json is the negative of that upper bound divided by 2N.
+
+## The five parity witnesses
+
+Each rational polynomial P is a linear combination of the odd generalized Laguerre polynomials of parameter n/2−1. Its radial function is P(t)exp(−t/2). For the weighted count budget, two lines in one parity class with normalized squared lengths x,y satisfy x+y≥4 and have squared cosine at most (x+y−4)²/(4xy). For directions with x,y in the charged interval around 2, the costs are computed from A(x)=1/n−(1−2/x)² and D=1−1/n. The helper checks the bilinear endpoint condition xy−n(x−2)(y−2)≤8, which implies the centered projector inner product is at most −sqrt(A(x)A(y)). Thus the costs A/(D+A) sum to at most one. The checker uses lower costs on the bins and rounds down to integer units. It also applies cumulative trace bounds conditional on the shortest represented bin. The first bin below 2−η admits only a singleton in the charged range. All radii beyond the last bin are independently covered by the tail sign.
+
+The exact integer dynamic program maximizes over every occupancy allowed by the relaxed costs and cumulative caps. It uses the optimal final allowance even when the fitted heights vary nonmonotonically. At rank 14 the inherited verifier uses rational Bernstein subdivision with a Taylor lower bound for the positive exponential. At the other four ranks the replay recomputes heights by enclosing every real stationary point and both endpoints with Arb. Its polynomial tail proof uses the rational substitution t=L+s/(1−s) and Bernstein subdivision. The receipts record a Gaussian tail correction if it is used. To see the endpoint implication, put X=1−2/x, Y=1−2/y and Z=1/n−XY. Then (x+y−4)²/(4xy)=XY+xy(X−Y)²/16 and Z²−A(x)A(y)=(X−Y)²/n. The corner test gives nxyZ≤8. Hence Z−sqrt(A(x)A(y))≥(X−Y)²/(2nZ)≥xy(X−Y)²/16, as required.
+
+## The eleven packing comparisons
+
+A reciprocal witness may specify a rational half-width η in `window` and a positive integer k in `bins`. The marked parity count uses the bin [1,2−η] followed by 2k equal bins through 2+η. The checker reconstructs the conditional count rows for these endpoints, checks the Welch denominator is positive, and includes the endpoints in the polynomial verification grid. Witnesses omitting these fields use η=1/5 and k=12.
+
+For a parent spatial test p(τu)exp(−τu/2), let q be the Laguerre transform and let ρq(0) be a spatial upper allowance valid for **each** minimum-one lattice. The parent proof may leave unused spatial deficits b(u)≥0. More precisely it gives
+
+    E Σ(all x) p(τu)exp(−τu/2) + 2 E Σ(pairs) b(u) ≤ ρ q(0).
+
+In balanced coordinates the Fourier transform has scale C²/τ and factor (C/τ)^a. Poisson summation and the weighted mean give
+
+    2 E Σ(pairs) [q(C²u/τ)exp(−C²u/(2τ)) + (τ/C)^a b(u)] / q(0)
+        ≤ ρ(τ/C)^a − 1.
+
+The first term in brackets is nonnegative for u≥1. The exact checker proves this on the whole half-line. In each bin it rounds the reciprocal lower bound down. Dividing pair counts by N accounts for the factor 2N in the computed price. The combined price can be dropped outside the checked range because both terms are nonnegative. This argument uses the same population on both sides of Poisson summation.
+
+* In ranks 28, 30, 32 and 34 the angular replay gives the spatial numerator from the certified parity and angular count maximization. We use its outward density number times a!(8/τ)^a as a conservative ρ. For rank 32 the comparison endpoint comes from the stronger Poisson-window register entry. The parent counts charge at most the first three multiples of a primitive vector with u≤9/4. Outside the primitive range we retain −p(τu)exp(−τu/2) only on closed bins disjoint from [j²,9j²/4] for all charged multiples j≥2. We assign zero spatial credit to every bin touching any excluded endpoint, so either convention for assigning an endpoint to a bin is valid.
+* In rank 36 the universal verifier proves the reduction in the pd36b spatial numerator. We start from (p(0)+spatial kernel origin)/q(0) and subtract the conservative spatial debit from its `dim36` proof. The denominator is q(0). Every u>2 is outside the compact support.
+* Ranks 38 and 42 use the joint Fourier/plane refits. Rank 48 uses the same parent radial function and the signed-plane Schur and radial-moment spatial allowance. The constraint p(τu)exp(−τu/2)+g(u)≤0 comes from the plane-sign and radial certificates, with g the compact diagonal correction. In its support the checker uses the sum of an Arb upper bound for p times the Gaussian and a rational Bernstein upper bound for g. Outside the support it uses the Gaussian polynomial alone. In rank 48 the signed refinement preserves the diagonal and the effective radial majorant. The gain in the constant comes from the Schur bound and the nonnegative radial moment.
+* Ranks 40 and 46 start from the unconditioned spatial ratio in the baseline rigorous3 receipt. The angular-energy proof reduces the spatial origin. In rank 46 the reduced origin of the preceding origin-reallocation proof is used first. The parent primitive-multiple count is one, so all vectors strictly beyond its 9/4 cutoff have unused spatial slack. In rank 44 the dfx44a spatial plane proof gives the numerator before minimum-plane or dual-mass deductions. Its kernel support is contained in u≤2.
+
+For the new test let h_i be a nonnegative residual height after subtracting a nonnegative price times the combined lower count row. On the short bins the program raises the heights to a decreasing sequence and applies the marked cumulative trace bounds. For u from the last short bin through 6, the count-row payment and the Gaussian repair cover the full test. Above 6 the checker verifies a sign on the complete ray. The auxiliary odd Gaussian subtracted with a rational coefficient r≥0 is
+
+    G(t)=exp(−t/(2A))−A^(n/2)exp(−At/2),   A given by the witness (default 4).
+
+It is nonnegative on all nonzero radii under consideration. Subtracting it raises the origin by r(A^(n/2)−1), which the verifier charges. On a finite bin it lower bounds G with the broad term at the right endpoint and the narrow term at the left. When the polynomial tail alone fails, the checker bounds the positive part of 2P(t)exp(−(1−1/A)t/2) at the left endpoint, at every possibly real stationary point, and at infinity. On that tail G(t)≥exp(−t/(2A))/2. All root enclosures, Gaussian evaluations and gamma-free cutoff comparisons use Arb or exact rationals. No floating-point LP output is accepted until the rational test passes.

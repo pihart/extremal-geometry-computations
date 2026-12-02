@@ -1,0 +1,22 @@
+{
+  "sources/angular_kernel_followup_20261122/certificates.json": "07a1f8124b947d97ecf8f8446077ab74d1d9d6f30dfcf1fbf9ebd22f6ef9048e",
+  "sources/angular_kernel_followup_20261122/origin-certificates.json": "dc12b97b4574019433a201b0ba224818e0d16b115963f924181349837319c25f",
+  "sources/angular_kernel_followup_20261122/verify.py": "0f2feecfce9760e192941e868cfdeb832970d85bd0261e945616681181137c16",
+  "sources/dual_mass_angular_energy_38_48_20261122/README.md": "fa956f900f500c0f6664ce53a4ef515d1f7cb4971bad1bd9e6693e3c20805c12",
+  "sources/dual_mass_angular_energy_38_48_20261122/RESEARCH.md": "c144a8bc035ce80fa2cbe87c03497425f125b27f30fb53f5cb3b84f615239b56",
+  "sources/dual_mass_angular_energy_38_48_20261122/certificates.json": "c7fd30382373bb6028be5c199087e4c54396dc5b6c8a00a6537c96964d327a67",
+  "sources/dual_mass_angular_energy_38_48_20261122/verify.py": "4a339bf86aca0bbbe4251ca9483a4548513583713f530818c31ffd31c0eb7ad7",
+  "sources/joint_fourier_plane_20261122/README.md": "68fa5084e9a6d278bafce6f830ac6ff8efca9ee83b0d97a3f053fb2fddb887ec",
+  "sources/joint_fourier_plane_20261122/certificates.json": "bae8ba419cb4781d7007a3c58e07fd1b916cd4ec79cf9e68bfb30adc369c3ddd",
+  "sources/joint_fourier_plane_20261122/verify.py": "48ac60f5ca320534254e64c60a5494b959186003f1be6de90a99909c935abc03",
+  "sources/poisson_anchor_windows_20261122/README.md": "26f822d3b689748fa96f42f7622f20c5a07bf7c7a2609bc870cabfbd8c777f0a",
+  "sources/poisson_anchor_windows_20261122/certificates.json": "a190bc1fdca621f3ebcea0b21714f2890a9bf101ea3475802699a7edc4b669d6",
+  "sources/poisson_anchor_windows_20261122/verify.py": "fbe17307452c1eb48cc662cc10e0d8a18b87c47da3ca0e049a94028168d63ed4",
+  "sources/register.json": "597584ecf5adebfec7c0933b4fa21cdfab0c158fce8c28251b2c57e8fe4964de",
+  "sources/signed_plane_schur_48_20261130/README.md": "047656b3301e9273357911c2dcb2af4894c97dd214f7467beaf0e213c7138069",
+  "sources/signed_plane_schur_48_20261130/verify.py": "2e5e6ff614052d6cc013981094e767da29e55731c2ebd0b8758ee55b2664834d",
+  "sources/universal_refinements_20261122/README.md": "80b3fbab95ead377d96d82bc9d0d8f16cb40d2593ab4c775afcbd9dfde22383e",
+  "sources/universal_refinements_20261122/certificates.json": "e66f619fd9e3ba388cb97d52abf79b3cad48e17be175bee8a82d271003b6c578",
+  "sources/universal_refinements_20261122/joint-slack36.json": "5bc98c8a363b3826b6c6e0310bd10b903818b18db126b79eb6f238f8fa389660",
+  "sources/universal_refinements_20261122/verify.py": "1c85e2deb88e0c97a5df9162d58fcf24b68fc5626625efa8684a61bb93dc60bd"
+}

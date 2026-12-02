@@ -1,0 +1,643 @@
+{
+  "status": "COMPLETE_SUPPLIED_BRANCH_ENUMERATION",
+  "scope": "all supplied branches only; cover theorem is caller responsibility",
+  "total_branches": 6,
+  "completed_branches": 6,
+  "branches": [
+    {
+      "index": 0,
+      "real_roots": 2,
+      "nonpositive": 2,
+      "nonmaxima": 0,
+      "maxima": [],
+      "saturated_basis": [
+        "z0",
+        "z1",
+        "z2",
+        "z3",
+        "z4**2 - 1",
+        "z5"
+      ],
+      "minor_count": 0,
+      "seconds": 10.997193917000004
+    },
+    {
+      "index": 1,
+      "real_roots": 2,
+      "nonpositive": 2,
+      "nonmaxima": 0,
+      "maxima": [],
+      "saturated_basis": [
+        "z0 - z4",
+        "z1",
+        "z2",
+        "z3",
+        "z4**2 - 1",
+        "z5"
+      ],
+      "minor_count": 0,
+      "seconds": 1.588481999999999
+    },
+    {
+      "index": 2,
+      "real_roots": 6,
+      "nonpositive": 5,
+      "nonmaxima": 0,
+      "maxima": [
+        {
+          "representative": 0,
+          "witness": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "candidate": {
+            "polynomial_coefficients": [
+              "1",
+              "-329/3"
+            ],
+            "isolating_interval": [
+              "109",
+              "110"
+            ],
+            "G_coefficients": [
+              [
+                [
+                  "4/3"
+                ],
+                [
+                  "-1/3"
+                ],
+                [
+                  "2/3"
+                ],
+                [
+                  "2/3"
+                ]
+              ],
+              [
+                [
+                  "-1/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "-2/3"
+                ]
+              ],
+              [
+                [
+                  "2/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "1/3"
+                ]
+              ],
+              [
+                [
+                  "2/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "1/3"
+                ],
+                [
+                  "4/3"
+                ]
+              ]
+            ],
+            "K": [
+              [
+                0,
+                -1,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0,
+                -1,
+                0
+              ]
+            ],
+            "minimum_coefficients": [
+              "4/3"
+            ],
+            "coefficient_order": "descending"
+          },
+          "shortest_vectors": 18,
+          "derivative_rank": 4,
+          "positive_weights": [
+            "7/33",
+            "7/33",
+            "1/33",
+            "1/11",
+            "1/11",
+            "5/33",
+            "1/11",
+            "1/11",
+            "1/33"
+          ]
+        }
+      ],
+      "saturated_basis": [
+        "z0 - z4/2",
+        "z1 + z4/2",
+        "z2**2 + 2*z2*z3",
+        "z2*z4 + z4**2/2",
+        "z3**2 + z4**2/2 - 1",
+        "z3*z4 - z4**2/4",
+        "z4**3 - 16*z4/9"
+      ],
+      "minor_count": 0,
+      "seconds": 37.110807583999986
+    },
+    {
+      "index": 3,
+      "real_roots": 4,
+      "nonpositive": 3,
+      "nonmaxima": 0,
+      "maxima": [
+        {
+          "representative": 0,
+          "witness": [
+            [
+              -1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              -1
+            ]
+          ],
+          "candidate": {
+            "polynomial_coefficients": [
+              "1",
+              "1/3"
+            ],
+            "isolating_interval": [
+              "-1/3",
+              "-1/3"
+            ],
+            "G_coefficients": [
+              [
+                [
+                  "4/3"
+                ],
+                [
+                  "-1/3"
+                ],
+                [
+                  "2/3"
+                ],
+                [
+                  "2/3"
+                ]
+              ],
+              [
+                [
+                  "-1/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "-2/3"
+                ]
+              ],
+              [
+                [
+                  "2/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "1/3"
+                ]
+              ],
+              [
+                [
+                  "2/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "1/3"
+                ],
+                [
+                  "4/3"
+                ]
+              ]
+            ],
+            "K": [
+              [
+                0,
+                -1,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0,
+                -1,
+                0
+              ]
+            ],
+            "minimum_coefficients": [
+              "4/3"
+            ],
+            "coefficient_order": "descending"
+          },
+          "shortest_vectors": 18,
+          "derivative_rank": 4,
+          "positive_weights": [
+            "7/33",
+            "7/33",
+            "1/33",
+            "1/11",
+            "1/11",
+            "5/33",
+            "1/11",
+            "1/11",
+            "1/33"
+          ]
+        }
+      ],
+      "saturated_basis": [
+        "z0 - z3 + z4/2",
+        "z1 + z4/2",
+        "z2 + z4/2",
+        "z3**2 + z4**2/2 - 1",
+        "z3*z4 - z4**2/4",
+        "z4**3 - 16*z4/9"
+      ],
+      "minor_count": 0,
+      "seconds": 6.147241792000045
+    },
+    {
+      "index": 4,
+      "real_roots": 4,
+      "nonpositive": 3,
+      "nonmaxima": 0,
+      "maxima": [
+        {
+          "representative": 0,
+          "witness": [
+            [
+              -1,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "candidate": {
+            "polynomial_coefficients": [
+              "1",
+              "-1/3"
+            ],
+            "isolating_interval": [
+              "1/3",
+              "1/3"
+            ],
+            "G_coefficients": [
+              [
+                [
+                  "4/3"
+                ],
+                [
+                  "1/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "2/3"
+                ]
+              ],
+              [
+                [
+                  "1/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "2/3"
+                ]
+              ],
+              [
+                [
+                  "-2/3"
+                ],
+                [
+                  "-2/3"
+                ],
+                [
+                  "4/3"
+                ],
+                [
+                  "-1/3"
+                ]
+              ],
+              [
+                [
+                  "2/3"
+                ],
+                [
+                  "2/3"
+                ],
+                [
+                  "-1/3"
+                ],
+                [
+                  "4/3"
+                ]
+              ]
+            ],
+            "K": [
+              [
+                0,
+                -1,
+                0,
+                0
+              ],
+              [
+                -1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0,
+                -1,
+                0
+              ]
+            ],
+            "minimum_coefficients": [
+              "4/3"
+            ],
+            "coefficient_order": "descending"
+          },
+          "shortest_vectors": 18,
+          "derivative_rank": 4,
+          "positive_weights": [
+            "7/39",
+            "3/13",
+            "5/39",
+            "1/39",
+            "1/13",
+            "5/39",
+            "1/39",
+            "1/13",
+            "5/39"
+          ]
+        }
+      ],
+      "saturated_basis": [
+        "z0 - z3 - z4/2",
+        "z1 + z4/2",
+        "z2 - z4/2",
+        "z3**2 + z4**2/2 - 1",
+        "z3*z4 + z4**2/4",
+        "z4**3 - 16*z4/9"
+      ],
+      "minor_count": 0,
+      "seconds": 4.349420375000022
+    },
+    {
+      "index": 5,
+      "real_roots": 2,
+      "nonpositive": 2,
+      "nonmaxima": 0,
+      "maxima": [],
+      "saturated_basis": [
+        "z0 - z3",
+        "z1",
+        "z2",
+        "z3**2 - 1",
+        "z4"
+      ],
+      "minor_count": 0,
+      "seconds": 0.6742412500000228
+    }
+  ],
+  "representatives": [
+    {
+      "polynomial_coefficients": [
+        "1",
+        "-329/3"
+      ],
+      "isolating_interval": [
+        "109",
+        "110"
+      ],
+      "G_coefficients": [
+        [
+          [
+            "4/3"
+          ],
+          [
+            "-1/3"
+          ],
+          [
+            "2/3"
+          ],
+          [
+            "2/3"
+          ]
+        ],
+        [
+          [
+            "-1/3"
+          ],
+          [
+            "4/3"
+          ],
+          [
+            "-2/3"
+          ],
+          [
+            "-2/3"
+          ]
+        ],
+        [
+          [
+            "2/3"
+          ],
+          [
+            "-2/3"
+          ],
+          [
+            "4/3"
+          ],
+          [
+            "1/3"
+          ]
+        ],
+        [
+          [
+            "2/3"
+          ],
+          [
+            "-2/3"
+          ],
+          [
+            "1/3"
+          ],
+          [
+            "4/3"
+          ]
+        ]
+      ],
+      "K": [
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "minimum_coefficients": [
+        "4/3"
+      ],
+      "coefficient_order": "descending"
+    }
+  ],
+  "metadata": {
+    "manifest_sha256": "e9987b9bc6454d5b3b8749d426a6397cd5774bd60c54584f671d0ce58cff0320",
+    "cover_record": 3,
+    "coordinate_method": "canonical ambient nullspace"
+  },
+  "saturation_method": "quotient_gram",
+  "seconds": 60.88816029199995,
+  "largest_value_representatives": [
+    0
+  ]
+}

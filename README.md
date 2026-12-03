@@ -1,5 +1,7 @@
 # Computations for Extremal Geometry of Narain Lattices
 
+[Paper on arXiv](https://arxiv.org/abs/2612.03720) · [Archived supplement on Zenodo](https://doi.org/10.5281/zenodo.24727515)
+
 Reader archive release 2026-12-01. Distributed as `extremal-geometry-computations.zip`.
 
 Extract the archive and run the commands from the directory containing this README. To verify every supplied file, run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. Use Python with assertions enabled. The basic radial and spinning Fourier, graph and Golay checks use the Python 3.11+ standard library.
